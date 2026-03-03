@@ -1,0 +1,2715 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow">
+    <meta name="description" content="Aiko May D. Gregorio, RPh — Clinical Pharmacist &amp; Drug Safety Associate with over 10 years of experience in pharmacovigilance, ICSR processing, and clinical pharmacy across global CROs and major hospitals.">
+    <meta property="og:title" content="Aiko May D. Gregorio — Clinical Pharmacist &amp; Drug Safety Associate">
+    <meta property="og:description" content="Dedicated to patient safety and precision pharmacovigilance. Over 10 years of experience across hospital clinical pharmacy and international drug safety reporting.">
+    <meta property="og:type" content="website">
+    <title>Aiko May D. Gregorio — Clinical Pharmacist &amp; Drug Safety Associate</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Raleway:wght@600;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome 5 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+    <style>
+/* ==========================================================================
+   AIKO MAY D. GREGORIO — Clinical Pharmacist & Drug Safety Associate
+   Medical Professional Portfolio — Complete CSS Stylesheet
+   Based on Montor Doctor Portfolio (Bootstrap 5.3 + Font Awesome 5.15.4)
+   Mobile-First Responsive Design | WCAG 2.1 AA Accessible
+   ========================================================================== */
+
+
+/* ==========================================================================
+   1. CSS CUSTOM PROPERTIES (DESIGN TOKENS)
+   ========================================================================== */
+
+:root {
+  /* Brand Colors */
+  --color-primary:        #2EC4B6;
+  --color-primary-dark:   #1A9E92;
+  --color-primary-deeper: #157A70;
+  --color-bg:             #F9FAFB;
+  --color-text:           #1A2634;
+  --color-text-light:     #5A6A7A;
+  --color-text-muted:     #8A9BAB;
+  --color-accent:         #E8F7F5;
+  --color-accent-mid:     #C5EDE9;
+  --color-white:          #FFFFFF;
+  --color-footer-bg:      #1A2634;
+  --color-border:         #E2E8F0;
+  --color-card-bg:        #FFFFFF;
+  --color-error:          #EF4444;
+  --color-accent-purple:       #6C63FF;
+  --color-accent-purple-light: #A855F7;
+  --color-accent-amber:        #F59E0B;
+  --color-accent-green:        #10B981;
+
+  /* Typography Scale */
+  --font-body:     'Poppins', sans-serif;
+  --font-heading:  'Raleway', sans-serif;
+
+  --text-xs:   0.75rem;    /* 12px */
+  --text-sm:   0.875rem;   /* 14px */
+  --text-base: 1rem;       /* 16px */
+  --text-lg:   1.125rem;   /* 18px */
+  --text-xl:   1.25rem;    /* 20px */
+  --text-2xl:  1.5rem;     /* 24px */
+  --text-3xl:  1.875rem;   /* 30px */
+  --text-4xl:  2.25rem;    /* 36px */
+  --text-5xl:  3rem;       /* 48px */
+
+  /* Spacing System */
+  --section-py:        50px;    /* Mobile section padding */
+  --section-py-desk:   80px;    /* Desktop section padding */
+  --container-px:      16px;
+
+  /* Shadows */
+  --shadow-sm:   0 1px 3px rgba(0, 0, 0, 0.06), 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-md:   0 4px 16px rgba(0, 0, 0, 0.08), 0 2px 6px rgba(0, 0, 0, 0.04);
+  --shadow-lg:   0 10px 32px rgba(0, 0, 0, 0.10), 0 4px 12px rgba(0, 0, 0, 0.06);
+  --shadow-xl:   0 20px 48px rgba(0, 0, 0, 0.12), 0 8px 20px rgba(0, 0, 0, 0.06);
+  --shadow-teal: 0 8px 24px rgba(46, 196, 182, 0.28);
+
+  /* Border Radius */
+  --radius-sm:   6px;
+  --radius-md:   12px;
+  --radius-lg:   20px;
+  --radius-xl:   28px;
+  --radius-full: 9999px;
+
+  /* Transitions */
+  --transition-fast:   all 0.2s ease;
+  --transition-base:   all 0.3s ease;
+  --transition-slow:   all 0.4s ease;
+  --transition-bounce: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* Z-index layers */
+  --z-preloader:    9999;
+  --z-sticky-top:   1020;
+  --z-scroll-btn:   1000;
+  --z-overlay:      10;
+}
+
+
+/* ==========================================================================
+   2. RESET & BASE STYLES
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: var(--text-base);
+  line-height: 1.7;
+  color: var(--color-text-light);
+  background-color: var(--color-bg);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Remove tap highlight on mobile */
+a,
+button,
+[role="button"] {
+  -webkit-tap-highlight-color: transparent;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: var(--transition-base);
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Focus visible for keyboard navigation (accessibility) */
+:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 3px;
+  border-radius: var(--radius-sm);
+}
+
+/* Remove default focus for mouse users */
+:focus:not(:focus-visible) {
+  outline: none;
+}
+
+
+/* ==========================================================================
+   3. TYPOGRAPHY — Mobile-First Scale
+   ========================================================================== */
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  color: var(--color-text);
+  line-height: 1.25;
+  margin-bottom: 1rem;
+}
+
+h1 { font-size: var(--text-3xl); }
+h2 { font-size: var(--text-2xl); }
+h3 { font-size: var(--text-xl); }
+h4 { font-size: var(--text-lg); }
+h5 { font-size: var(--text-base); }
+h6 { font-size: var(--text-sm); }
+
+p {
+  margin-bottom: 1rem;
+  line-height: 1.75;
+}
+
+p:last-child {
+  margin-bottom: 0;
+}
+
+/* Scale up typography on larger screens */
+@media (min-width: 768px) {
+  h1 { font-size: var(--text-4xl); }
+  h2 { font-size: var(--text-3xl); }
+  h3 { font-size: var(--text-2xl); }
+}
+
+@media (min-width: 992px) {
+  h1 { font-size: var(--text-5xl); }
+  h2 { font-size: var(--text-4xl); }
+}
+
+/* Shared section title style (d2c pattern) */
+.d2c_title {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: 1.25rem;
+}
+
+.d2c_title span {
+  color: var(--color-primary);
+  display: block;
+}
+
+@media (min-width: 768px) {
+  .d2c_title span {
+    display: inline;
+  }
+}
+
+.d2c_section_title {
+  font-family: var(--font-heading);
+  font-size: var(--text-xl);
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: 1rem;
+}
+
+@media (min-width: 768px) {
+  .d2c_section_title {
+    font-size: var(--text-2xl);
+  }
+}
+
+.d2c_sub_title {
+  font-weight: 600;
+  color: var(--color-primary);
+  font-size: var(--text-lg);
+  margin-bottom: 0.75rem;
+}
+
+
+/* ==========================================================================
+   4. GLOBAL BUTTON STYLES
+   ========================================================================== */
+
+.d2c_btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.75rem;
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--color-white) !important;
+  background-color: var(--color-primary);
+  border: 2px solid var(--color-primary);
+  border-radius: var(--radius-full);
+  cursor: pointer;
+  transition: var(--transition-base);
+  text-decoration: none;
+  white-space: nowrap;
+  min-height: 44px;
+  min-width: 44px;
+}
+
+.d2c_btn:hover,
+.d2c_btn:focus-visible {
+  background-color: var(--color-primary-dark);
+  border-color: var(--color-primary-dark);
+  color: var(--color-white) !important;
+  box-shadow: var(--shadow-teal);
+  transform: translateY(-2px);
+}
+
+.d2c_btn:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+/* Inverted / Outlined variant */
+.d2c_btn_invert {
+  color: var(--color-primary) !important;
+  background-color: transparent;
+  border-color: var(--color-primary);
+}
+
+.d2c_btn_invert:hover,
+.d2c_btn_invert:focus-visible {
+  color: var(--color-white) !important;
+  background-color: var(--color-primary);
+  box-shadow: var(--shadow-teal);
+}
+
+/* White outlined variant (for dark backgrounds) */
+.d2c_btn_white {
+  color: var(--color-white) !important;
+  background-color: transparent;
+  border-color: var(--color-white);
+}
+
+.d2c_btn_white:hover {
+  color: var(--color-primary) !important;
+  background-color: var(--color-white);
+}
+
+/* Small button */
+.d2c_btn_sm {
+  padding: 0.5rem 1.25rem;
+  font-size: var(--text-xs);
+}
+
+
+/* ==========================================================================
+   5. PRELOADER
+   ========================================================================== */
+
+#preloader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: var(--color-white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: var(--z-preloader);
+  transition: opacity 0.5s ease, visibility 0.5s ease;
+}
+
+#preloader.loaded {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+/* Spinner ring (CSS-only, no image dependency) */
+#preloader::after {
+  content: '';
+  display: block;
+  width: 56px;
+  height: 56px;
+  border: 4px solid var(--color-accent-mid);
+  border-top-color: var(--color-primary);
+  border-radius: 50%;
+  animation: preloaderSpin 0.8s linear infinite;
+}
+
+@keyframes preloaderSpin {
+  to { transform: rotate(360deg); }
+}
+
+
+/* ==========================================================================
+   6. SKIP TO CONTENT
+   ========================================================================== */
+
+.skip-link {
+  position: absolute;
+  top: -100%;
+  left: 1rem;
+  background-color: var(--color-primary);
+  color: var(--color-white) !important;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0 0 var(--radius-md) var(--radius-md);
+  font-weight: 600;
+  z-index: 10000;
+  transition: top 0.2s ease;
+}
+
+.skip-link:focus {
+  top: 0;
+}
+
+
+/* ==========================================================================
+   7. NAVIGATION
+   ========================================================================== */
+
+.d2c_navbar {
+  background-color: var(--color-white);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+  position: sticky;
+  top: 0;
+  z-index: var(--z-sticky-top);
+  transition: box-shadow 0.3s ease, background-color 0.3s ease;
+}
+
+.d2c_navbar.scrolled {
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.10);
+}
+
+/* Navbar container inner */
+.d2c_navbar .navbar {
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+  min-height: 64px;
+}
+
+/* Text-based logo */
+.d2c_navbar .navbar-brand {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: var(--text-lg);
+  color: var(--color-text) !important;
+  letter-spacing: 0.04em;
+  line-height: 1;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.375rem;
+}
+
+/* Text logo */
+.d2c_navbar .navbar-brand .brand-text {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1.05rem;
+  letter-spacing: 0.06em;
+  color: var(--color-text);
+  text-transform: uppercase;
+}
+
+.d2c_navbar .navbar-brand .brand-text span {
+  color: var(--color-primary);
+}
+
+/* Nav links */
+.d2c_navbar .nav-link {
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: var(--text-sm);
+  color: var(--color-text-light) !important;
+  padding: 0.5rem 0.875rem !important;
+  position: relative;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  transition: var(--transition-base);
+  border-radius: var(--radius-sm);
+}
+
+.d2c_navbar .nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: 4px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 2px;
+  background-color: var(--color-primary);
+  border-radius: var(--radius-full);
+  transition: width 0.3s ease;
+}
+
+.d2c_navbar .nav-link:hover,
+.d2c_navbar .nav-link:focus-visible,
+.d2c_navbar .nav-item.active .nav-link {
+  color: var(--color-primary) !important;
+}
+
+.d2c_navbar .nav-link:hover::after,
+.d2c_navbar .nav-item.active .nav-link::after {
+  width: calc(100% - 1.75rem);
+}
+
+/* CTA nav button */
+.d2c_navbar .d2c_btn.nav-link {
+  color: var(--color-white) !important;
+  padding: 0.5rem 1.25rem !important;
+}
+
+.d2c_navbar .d2c_btn.nav-link::after {
+  display: none;
+}
+
+/* Hamburger toggler — hidden on lg+ by Bootstrap's navbar-expand-lg */
+.d2c_navbar .navbar-toggler {
+  border: none;
+  padding: 0.5rem;
+  min-width: 44px;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  color: var(--color-text);
+  font-size: 1.25rem;
+  border-radius: var(--radius-sm);
+  transition: var(--transition-base);
+}
+@media (max-width: 991.98px) {
+  .d2c_navbar .navbar-toggler {
+    display: flex;
+  }
+}
+
+.d2c_navbar .navbar-toggler:hover {
+  background-color: var(--color-accent);
+  color: var(--color-primary);
+}
+
+.d2c_navbar .navbar-toggler:focus {
+  box-shadow: none;
+}
+
+.d2c_navbar .navbar-toggler-icon {
+  background-image: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.d2c_navbar .navbar-toggler-icon i {
+  font-size: 1.1rem;
+  line-height: 1;
+}
+
+/* Mobile nav collapse panel */
+.d2c_navbar .navbar-collapse {
+  background-color: var(--color-white);
+}
+
+@media (max-width: 991.98px) {
+  .d2c_navbar .navbar-collapse.show,
+  .d2c_navbar .navbar-collapse.collapsing {
+    border-top: 1px solid var(--color-border);
+    margin: 0 -1rem;
+    padding: 0.75rem 1rem 1rem;
+  }
+
+  .d2c_navbar .nav-link {
+    padding: 0.625rem 0.5rem !important;
+    font-size: var(--text-base);
+  }
+
+  .d2c_navbar .nav-link::after {
+    display: none;
+  }
+
+  .d2c_navbar .d2c_btn.nav-link {
+    margin-top: 0.5rem;
+    justify-content: center;
+    width: 100%;
+  }
+}
+
+
+/* ==========================================================================
+   8. HERO SECTION
+   ========================================================================== */
+
+.d2c_hero {
+  background-color: var(--color-bg);
+  padding-top: 40px;
+  padding-bottom: 40px;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Decorative background blobs */
+.d2c_hero::before {
+  content: '';
+  position: absolute;
+  top: -120px;
+  right: -120px;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(46,196,182,0.10) 0%, transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.d2c_hero::after {
+  content: '';
+  position: absolute;
+  bottom: -80px;
+  left: -80px;
+  width: 360px;
+  height: 360px;
+  background: radial-gradient(circle, rgba(46,196,182,0.07) 0%, transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+/* Image wrapper */
+.d2c_hero_image_wrapper {
+  width: 100%;
+  height: 520px;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  position: relative;
+  margin-bottom: 2rem;
+}
+
+.d2c_hero_image_wrapper img {
+  width: 100%;
+  height: 110%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+}
+
+/* Subtle teal gradient at bottom of hero image */
+.d2c_hero_image_wrapper::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 100px;
+  background: linear-gradient(to top, rgba(46,196,182,0.18), transparent);
+  pointer-events: none;
+}
+
+/* Hero text column */
+.d2c_hero_content {
+  padding: 1.5rem 0;
+}
+
+.d2c_hero_tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: var(--color-accent);
+  color: var(--color-primary-dark);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.375rem 0.875rem;
+  border-radius: var(--radius-full);
+  margin-bottom: 1.25rem;
+}
+
+.d2c_hero_tag i {
+  font-size: 0.7rem;
+}
+
+.d2c_hero_title {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  color: var(--color-text);
+  line-height: 1.15;
+  margin-bottom: 0.75rem;
+  font-size: var(--text-3xl);
+}
+
+.d2c_hero_title span {
+  color: var(--color-primary);
+}
+
+.d2c_hero_subtitle {
+  font-size: var(--text-lg);
+  font-weight: 500;
+  color: var(--color-primary-dark);
+  margin-bottom: 1rem;
+  display: block;
+}
+
+.d2c_hero_text {
+  color: var(--color-text-light);
+  margin-bottom: 2rem;
+  font-size: var(--text-base);
+  max-width: 480px;
+}
+
+.d2c_hero_cta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.875rem;
+}
+
+/* Desktop hero layout */
+@media (min-width: 768px) {
+  .d2c_hero {
+    padding-top: 60px;
+    padding-bottom: 60px;
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+  }
+
+  .d2c_hero_image_wrapper {
+    height: 620px;
+    border-radius: var(--radius-xl);
+    margin-bottom: 0;
+  }
+
+  .d2c_hero_title {
+    font-size: var(--text-4xl);
+  }
+}
+
+@media (min-width: 992px) {
+  .d2c_hero {
+    padding-top: 80px;
+    padding-bottom: 80px;
+    min-height: 680px;
+  }
+
+  .d2c_hero_title {
+    font-size: var(--text-5xl);
+  }
+}
+
+
+/* ==========================================================================
+   9. STATS / COUNTER BAR
+   ========================================================================== */
+
+.d2c_counter {
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
+  padding: 2.5rem 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.d2c_counter::before {
+  content: '';
+  position: absolute;
+  top: -60px;
+  right: -60px;
+  width: 200px;
+  height: 200px;
+  background: rgba(255,255,255,0.06);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.d2c_counter::after {
+  content: '';
+  position: absolute;
+  bottom: -80px;
+  left: -40px;
+  width: 240px;
+  height: 240px;
+  background: rgba(255,255,255,0.04);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.d2c_counter .row {
+  row-gap: 1.5rem;
+}
+
+.d2c_counter_item {
+  text-align: center;
+  color: var(--color-white);
+  padding: 1rem 0.5rem;
+}
+
+.d2c_counter_number {
+  font-family: var(--font-heading);
+  font-size: var(--text-4xl);
+  font-weight: 700;
+  line-height: 1;
+  color: var(--color-white);
+  display: block;
+  margin-bottom: 0.375rem;
+}
+
+.d2c_counter_label {
+  font-size: var(--text-sm);
+  font-weight: 400;
+  color: rgba(255,255,255,0.82);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  display: block;
+  margin-bottom: 0;
+}
+
+/* Mobile: 2x2 grid — row dividers and column dividers */
+.d2c_counter_item:nth-child(odd) {
+  border-right: 1px solid rgba(255,255,255,0.15);
+}
+
+.d2c_counter_item:nth-child(1),
+.d2c_counter_item:nth-child(2) {
+  border-bottom: 1px solid rgba(255,255,255,0.15);
+  padding-bottom: 1.5rem;
+}
+
+@media (min-width: 576px) {
+  /* Reset mobile rules, apply single-row dividers */
+  .d2c_counter_item:nth-child(odd) {
+    border-right: none;
+  }
+
+  .d2c_counter_item:nth-child(1),
+  .d2c_counter_item:nth-child(2) {
+    border-bottom: none;
+    padding-bottom: 0.5rem;
+  }
+
+  .d2c_counter_item:not(:last-child) {
+    border-right: 1px solid rgba(255,255,255,0.15);
+    padding-bottom: 0.5rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .d2c_counter {
+    padding: 3rem 0;
+  }
+
+  .d2c_counter_number {
+    font-size: var(--text-5xl);
+  }
+}
+
+
+/* ==========================================================================
+   10. ABOUT SECTION
+   ========================================================================== */
+
+.d2c_about {
+  padding: var(--section-py) 0;
+  background-color: var(--color-accent);
+  position: relative;
+}
+
+.d2c_about::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--color-primary), var(--color-primary-dark), transparent);
+}
+
+.d2c_about_text {
+  padding: 1.5rem 0;
+}
+
+.d2c_about_text p {
+  color: var(--color-text-light);
+  margin-bottom: 1.25rem;
+  line-height: 1.8;
+}
+
+.d2c_about_image_wrap {
+  position: relative;
+  margin-top: 2rem;
+}
+
+.d2c_about_image_wrap img {
+  width: 100%;
+  height: 480px;
+  object-fit: cover;
+  object-position: top center;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-xl);
+  position: relative;
+  z-index: 2;
+}
+
+.d2c_about_image_wrap::before {
+  content: '';
+  position: absolute;
+  bottom: -16px;
+  right: -16px;
+  width: 70%;
+  height: 70%;
+  background-color: var(--color-accent-mid);
+  border-radius: var(--radius-lg);
+  z-index: 1;
+}
+
+/* Gradient overlay on about image */
+.d2c_bg_gradient {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 50%;
+  background: linear-gradient(to top, rgba(26,38,52,0.25), transparent);
+  border-radius: 0 0 var(--radius-lg) var(--radius-lg);
+  z-index: 3;
+  pointer-events: none;
+}
+
+@media (min-width: 768px) {
+  .d2c_about_image_wrap {
+    margin-top: 0;
+  }
+}
+
+@media (min-width: 992px) {
+  .d2c_about {
+    padding: var(--section-py-desk) 0;
+  }
+}
+
+
+/* ==========================================================================
+   11. EXPERTISE / SERVICES SECTION
+   ========================================================================== */
+
+.d2c_services {
+  padding: var(--section-py) 0;
+  background-color: var(--color-white);
+}
+
+.d2c_services_card {
+  background-color: var(--color-card-bg);
+  border-radius: var(--radius-lg);
+  padding: 2rem 1.25rem 1.75rem;
+  text-align: center;
+  box-shadow: var(--shadow-md);
+  border: 1px solid var(--color-border);
+  transition: var(--transition-base);
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+.d2c_services_card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--color-primary), var(--color-primary-dark));
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+  transform-origin: left center;
+}
+
+.d2c_services_card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-xl);
+  border-color: var(--color-accent-mid);
+}
+
+.d2c_services_card:hover::before {
+  transform: scaleX(1);
+}
+
+.d2c_services_icon_wrap {
+  width: 72px;
+  height: 72px;
+  background-color: var(--color-accent);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1.25rem;
+  transition: var(--transition-base);
+}
+
+.d2c_services_icon_wrap i {
+  font-size: 1.625rem;
+  color: var(--color-primary);
+  transition: var(--transition-base);
+}
+
+.d2c_services_card:hover .d2c_services_icon_wrap {
+  background-color: var(--color-primary);
+  box-shadow: var(--shadow-teal);
+}
+
+.d2c_services_card:hover .d2c_services_icon_wrap i {
+  color: var(--color-white);
+  transform: scale(1.1);
+}
+
+.d2c_service_title {
+  font-family: var(--font-heading);
+  font-size: var(--text-base);
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: 0.75rem;
+}
+
+.d2c_service_desc {
+  font-size: var(--text-sm);
+  color: var(--color-text-light);
+  line-height: 1.6;
+  margin-bottom: 0;
+}
+
+/* Grid: 1 col mobile → 2 tablet → 5 desktop */
+.d2c_services .services_grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+  margin-top: 2.5rem;
+}
+
+@media (min-width: 576px) {
+  .d2c_services .services_grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 992px) {
+  .d2c_services {
+    padding: var(--section-py-desk) 0;
+  }
+
+  .d2c_services .services_grid {
+    grid-template-columns: repeat(5, 1fr);
+    gap: 1.5rem;
+  }
+}
+
+
+/* ==========================================================================
+   12. FEATURES / EXPERIENCE PANELS (Alternating Sections)
+   ========================================================================== */
+
+.d2c_features {
+  padding: var(--section-py) 0;
+  background-color: var(--color-bg);
+}
+
+.d2c_features.d2c_features_alt {
+  background-color: var(--color-white);
+}
+
+.d2c_features .row {
+  align-items: center;
+}
+
+.d2c_number {
+  font-family: var(--font-heading);
+  font-size: 4rem;
+  font-weight: 700;
+  color: var(--color-accent-mid);
+  line-height: 1;
+  margin-bottom: 0.5rem;
+  -webkit-text-stroke: 2px var(--color-primary);
+}
+
+.d2c_features_content {
+  padding: 1.5rem 0;
+}
+
+.d2c_features_content p {
+  color: var(--color-text-light);
+  line-height: 1.8;
+  margin-bottom: 1.5rem;
+}
+
+.d2c_features_image_wrap {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  background-color: var(--color-accent);
+}
+
+.d2c_features_image_wrap img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  display: block;
+  border-radius: var(--radius-lg);
+  transition: transform 0.5s ease;
+}
+
+.d2c_features_image_wrap:hover img {
+  transform: scale(1.03);
+}
+
+.d2c_features_image_wrap.has_overlay::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom right,
+    rgba(46,196,182,0.45),
+    rgba(26,158,146,0.25)
+  );
+  border-radius: var(--radius-lg);
+  pointer-events: none;
+}
+
+/* Panel 1: subtle dark vignette at bottom for text contrast */
+.d2c_features_image_wrap.has_vignette::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(26, 38, 52, 0.30) 0%,
+    transparent 60%
+  );
+  border-radius: var(--radius-lg);
+  pointer-events: none;
+}
+
+/* Panel 3: warm-to-teal diagonal overlay for visual variety */
+.d2c_features_image_wrap.has_overlay_warm::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top left,
+    rgba(46, 196, 182, 0.35),
+    rgba(26, 38, 52, 0.15)
+  );
+  border-radius: var(--radius-lg);
+  pointer-events: none;
+}
+
+.d2c_exp_subtitle {
+  font-size: var(--text-sm);
+  color: var(--color-primary-dark);
+  font-weight: 600;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.d2c_exp_subtitle i {
+  font-size: 0.8rem;
+}
+
+@media (max-width: 767.98px) {
+  .d2c_features_content {
+    padding: 1.25rem 0 0;
+  }
+}
+
+@media (min-width: 768px) {
+  .d2c_features {
+    padding: var(--section-py) 0;
+  }
+}
+
+@media (min-width: 992px) {
+  .d2c_features {
+    padding: var(--section-py-desk) 0;
+  }
+
+  .d2c_features_content {
+    padding: 2rem;
+  }
+}
+
+
+/* ==========================================================================
+   13. CREDENTIALS SECTION
+   ========================================================================== */
+
+.d2c_credentials {
+  padding: var(--section-py) 0;
+  background-color: var(--color-accent);
+}
+
+.d2c_credentials_card {
+  background-color: var(--color-white);
+  border-radius: var(--radius-lg);
+  padding: 2rem 1.5rem;
+  text-align: center;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--color-border);
+  height: 100%;
+  transition: var(--transition-base);
+  position: relative;
+  overflow: hidden;
+}
+
+.d2c_credentials_card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--color-primary), var(--color-primary-dark));
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+  transform-origin: left center;
+}
+
+.d2c_credentials_card:hover::before {
+  transform: scaleX(1);
+}
+
+.d2c_credentials_card:hover {
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-4px);
+  border-color: var(--color-accent-mid);
+}
+
+.d2c_credentials_card:hover .d2c_credentials_icon {
+  background-color: var(--color-primary);
+  box-shadow: var(--shadow-teal);
+}
+
+.d2c_credentials_card:hover .d2c_credentials_icon i {
+  color: var(--color-white);
+}
+
+.d2c_credentials_icon {
+  width: 60px;
+  height: 60px;
+  background-color: var(--color-accent);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1.25rem;
+}
+
+.d2c_credentials_icon i {
+  font-size: 1.375rem;
+  color: var(--color-primary);
+  transition: var(--transition-base);
+}
+
+.d2c_credentials_title {
+  font-family: var(--font-heading);
+  font-size: var(--text-base);
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: 0.5rem;
+}
+
+.d2c_credentials_detail {
+  font-size: var(--text-sm);
+  color: var(--color-text-light);
+  line-height: 1.6;
+  margin-bottom: 0;
+}
+
+@media (min-width: 992px) {
+  .d2c_credentials {
+    padding: var(--section-py-desk) 0;
+  }
+}
+
+
+/* ==========================================================================
+   14. CAREER MILESTONES
+   ========================================================================== */
+
+.d2c_milestones {
+  padding: var(--section-py) 0;
+  background-color: var(--color-white);
+}
+
+.d2c_milestone_card {
+  background-color: var(--color-card-bg);
+  border-radius: var(--radius-lg);
+  padding: 2rem 1.5rem 1.75rem;
+  box-shadow: var(--shadow-md);
+  border: 1px solid var(--color-border);
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+  transition: var(--transition-base);
+}
+
+.d2c_milestone_card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--color-primary), var(--color-primary-dark));
+  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+}
+
+.d2c_milestone_card:nth-child(2)::before {
+  background: linear-gradient(90deg, var(--color-accent-purple), var(--color-accent-purple-light));
+}
+
+.d2c_milestone_card:nth-child(3)::before {
+  background: linear-gradient(90deg, var(--color-accent-amber), var(--color-error));
+}
+
+.d2c_milestone_card:nth-child(4)::before {
+  background: linear-gradient(90deg, var(--color-accent-green), var(--color-primary));
+}
+
+.d2c_milestone_card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-xl);
+}
+
+.d2c_milestone_icon {
+  font-size: 2rem;
+  color: var(--color-primary);
+  margin-bottom: 1.25rem;
+  display: block;
+  transition: var(--transition-base);
+}
+
+
+.d2c_milestone_card:nth-child(2) .d2c_milestone_icon {
+  color: var(--color-accent-purple);
+}
+
+.d2c_milestone_card:nth-child(3) .d2c_milestone_icon {
+  color: var(--color-accent-amber);
+}
+
+.d2c_milestone_card:nth-child(4) .d2c_milestone_icon {
+  color: var(--color-accent-green);
+}
+
+.d2c_milestone_title {
+  font-family: var(--font-heading);
+  font-size: var(--text-lg);
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: 0.75rem;
+}
+
+.d2c_milestone_text {
+  font-size: var(--text-sm);
+  color: var(--color-text-light);
+  line-height: 1.7;
+  margin-bottom: 0;
+}
+
+.d2c_milestones .milestones_grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+  margin-top: 2.5rem;
+}
+
+@media (min-width: 576px) {
+  .d2c_milestones .milestones_grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 992px) {
+  .d2c_milestones {
+    padding: var(--section-py-desk) 0;
+  }
+
+  .d2c_milestones .milestones_grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+  }
+}
+
+
+/* ==========================================================================
+   15. CONTACT SECTION
+   ========================================================================== */
+
+.d2c_contact {
+  padding: var(--section-py) 0;
+  background-color: var(--color-accent);
+  position: relative;
+}
+
+.d2c_contact::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(circle, rgba(46,196,182,0.12) 1px, transparent 1px);
+  background-size: 24px 24px;
+  pointer-events: none;
+}
+
+.d2c_contact .container {
+  position: relative;
+  z-index: 1;
+}
+
+.d2c_contact_form {
+  background-color: var(--color-white);
+  border-radius: var(--radius-xl);
+  padding: 2rem 1.5rem;
+  box-shadow: var(--shadow-lg);
+}
+
+.form_validation .form-group {
+  margin-bottom: 1.25rem;
+}
+
+.form_validation .form-group p,
+.form_validation label {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--color-text);
+  margin-bottom: 0.375rem;
+  display: block;
+}
+
+.form_validation .form-control {
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 0.75rem 1rem;
+  font-size: var(--text-sm);
+  font-family: var(--font-body);
+  color: var(--color-text);
+  background-color: var(--color-white);
+  transition: var(--transition-base);
+  min-height: 44px;
+  width: 100%;
+}
+
+.form_validation .form-control::placeholder {
+  color: var(--color-text-muted);
+  font-weight: 400;
+}
+
+.form_validation .form-control:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 4px rgba(46,196,182,0.15);
+  outline: none;
+  background-color: var(--color-white);
+}
+
+.form_validation .form-control:focus::placeholder {
+  color: transparent;
+}
+
+.form_validation .form-control:invalid:not(:placeholder-shown) {
+  border-color: var(--color-error);
+}
+
+.form_validation .form-control:valid:not(:placeholder-shown) {
+  border-color: var(--color-primary);
+}
+
+.form_validation textarea.form-control {
+  resize: vertical;
+  min-height: 130px;
+}
+
+.form_validation .d2c_btn[type="submit"] {
+  width: 100%;
+  font-size: var(--text-base);
+  padding: 0.875rem 2rem;
+}
+
+/* Contact intro text */
+.d2c_contact_intro {
+  color: var(--color-text-light);
+  margin-bottom: 1.75rem;
+}
+
+/* Contact section portrait photo */
+.d2c_contact_photo {
+  width: 100%;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-xl);
+  display: block;
+  object-fit: cover;
+  object-position: top center;
+}
+
+@media (min-width: 992px) {
+  .d2c_contact {
+    padding: var(--section-py-desk) 0;
+  }
+
+  .d2c_contact_form {
+    padding: 2.5rem 2rem;
+  }
+}
+
+
+/* ==========================================================================
+   16. FOOTER
+   ========================================================================== */
+
+.d2c_footer {
+  background-color: var(--color-footer-bg);
+  padding-top: 3.5rem;
+  padding-bottom: 0;
+}
+
+.d2c_footer_logo {
+  margin-bottom: 1.5rem;
+}
+
+.d2c_footer_logo_text {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: var(--text-xl);
+  color: var(--color-white);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.d2c_footer_logo_text span {
+  color: var(--color-primary);
+}
+
+.d2c_footer_1 p {
+  color: rgba(255,255,255,0.6);
+  font-size: var(--text-sm);
+  line-height: 1.75;
+}
+
+.d2c_footer_2 h4,
+.d2c_footer_3 h4 {
+  font-family: var(--font-heading);
+  color: var(--color-white);
+  font-size: var(--text-base);
+  font-weight: 700;
+  margin-bottom: 1.25rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.d2c_footer_2 p {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  color: rgba(255,255,255,0.65);
+  font-size: var(--text-sm);
+  margin-bottom: 0.875rem;
+}
+
+.d2c_footer_2 p span {
+  color: var(--color-primary);
+  flex-shrink: 0;
+  margin-top: 0.1rem;
+}
+
+.d2c_footer_2 p a {
+  color: rgba(255,255,255,0.65);
+  transition: var(--transition-base);
+}
+
+.d2c_footer_2 p a:hover {
+  color: var(--color-primary);
+}
+
+.d2c_social {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.d2c_social a {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background-color: rgba(255,255,255,0.08);
+  color: rgba(255,255,255,0.7);
+  font-size: 0.9rem;
+  transition: var(--transition-base);
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+.d2c_social a:hover {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  border-color: var(--color-primary);
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-teal);
+}
+
+.d2c_footer_1,
+.d2c_footer_2,
+.d2c_footer_3 {
+  margin-bottom: 2.5rem;
+}
+
+.d2c_copyright {
+  border-top: 1px solid rgba(255,255,255,0.1);
+  padding-top: 1.25rem;
+  padding-bottom: 1.25rem;
+  margin-top: 1rem;
+}
+
+.d2c_copyright_text_col p,
+.d2c_copyright_right p {
+  font-size: var(--text-sm);
+  color: rgba(255,255,255,0.5);
+  margin-bottom: 0;
+}
+
+
+/* ==========================================================================
+   17. SCROLL-TO-TOP BUTTON
+   ========================================================================== */
+
+#scrollToTopBtn {
+  position: fixed;
+  bottom: 1.75rem;
+  right: 1.75rem;
+  z-index: var(--z-scroll-btn);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(16px);
+  transition: var(--transition-base);
+}
+
+#scrollToTopBtn.visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+#scrollToTopBtn a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  border-radius: 50%;
+  font-size: 1rem;
+  box-shadow: var(--shadow-teal);
+  transition: var(--transition-bounce);
+}
+
+#scrollToTopBtn a:hover {
+  background-color: var(--color-primary-dark);
+  transform: scale(1.12) translateY(-3px);
+  box-shadow: var(--shadow-xl);
+}
+
+
+/* ==========================================================================
+   18. ANIMATIONS & TRANSITIONS
+   ========================================================================== */
+
+.d2c_animate {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.d2c_animate.in_view {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Staggered delay for children */
+.d2c_animate:nth-child(1) { transition-delay: 0.05s; }
+.d2c_animate:nth-child(2) { transition-delay: 0.15s; }
+.d2c_animate:nth-child(3) { transition-delay: 0.25s; }
+.d2c_animate:nth-child(4) { transition-delay: 0.35s; }
+.d2c_animate:nth-child(5) { transition-delay: 0.45s; }
+
+/* Respect prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .d2c_animate {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+
+/* ==========================================================================
+   19. UTILITY OVERRIDES & HELPERS
+   ========================================================================== */
+
+.container {
+  padding-left: var(--container-px);
+  padding-right: var(--container-px);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+html, body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+.row {
+  --bs-gutter-x: 1.5rem;
+}
+
+@media (max-width: 575.98px) {
+  .row {
+    --bs-gutter-x: 1rem;
+  }
+}
+
+@media (min-width: 576px) {
+  :root {
+    --container-px: 20px;
+  }
+}
+
+@media (min-width: 768px) {
+  :root {
+    --container-px: 24px;
+    --section-py: 60px;
+  }
+}
+
+@media (min-width: 992px) {
+  :root {
+    --section-py: var(--section-py-desk);
+  }
+}
+
+@media (min-width: 1200px) {
+  :root {
+    --container-px: 16px;
+  }
+}
+
+@media print {
+  .d2c_navbar,
+  #scrollToTopBtn,
+  #preloader {
+    display: none !important;
+  }
+
+  body {
+    color: #000;
+    background: #fff;
+  }
+}
+    </style>
+  </head>
+
+  <body>
+    <!-- Skip to content (accessibility) -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Preloader -->
+    <div id="preloader" role="status" aria-label="Loading page"></div>
+
+    <main id="main-content">
+
+      <!-- ================================================================
+           1. NAVIGATION
+           ================================================================ -->
+      <header class="d2c_navbar sticky-top">
+        <div class="container">
+          <nav class="navbar navbar-expand-lg" id="d2c_main_nav" aria-label="Primary navigation">
+            <!-- Brand / Logo -->
+            <a class="navbar-brand" href="#d2c_hero" aria-label="Aiko Gregorio — go to top">
+              <span class="brand-text">AIKO <span>GREGORIO</span></span>
+            </a>
+
+            <!-- Mobile hamburger -->
+            <button
+              class="navbar-toggler"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#navbarMain"
+              aria-controls="navbarMain"
+              aria-expanded="false"
+              aria-label="Toggle navigation menu"
+            >
+              <span class="navbar-toggler-icon">
+                <i class="fas fa-bars" aria-hidden="true"></i>
+              </span>
+            </button>
+
+            <!-- Nav links -->
+            <div class="collapse navbar-collapse" id="navbarMain">
+              <ul class="navbar-nav ms-auto align-items-lg-center" id="navLinks">
+                <li class="nav-item active">
+                  <a class="nav-link" href="#d2c_hero">Home</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#d2c_about">About</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#d2c_services">Expertise</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#d2c_features">Experience</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#d2c_credentials">Credentials</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#d2c_contact">Contact</a>
+                </li>
+                <li class="nav-item ms-lg-2">
+                  <a
+                    class="d2c_btn nav-link"
+                    href="./Aiko%20May%20Gregorio%20-%20Signed%20Resume.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Download Aiko's resume PDF"
+                  >
+                    <i class="fas fa-download me-2" aria-hidden="true"></i>
+                    Download Resume
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </nav>
+        </div>
+      </header>
+
+
+      <!-- ================================================================
+           2. HERO SECTION
+           ================================================================ -->
+      <section class="d2c_hero" id="d2c_hero" aria-labelledby="hero-heading">
+        <div class="container">
+          <div class="row align-items-center">
+
+            <!-- Left: Photo -->
+            <div class="col-md-6 mb-4 mb-md-0">
+              <div class="d2c_hero_image_wrapper">
+                <img
+                  src="./IMG_6505.png"
+                  alt="Aiko May D. Gregorio, Clinical Pharmacist and Drug Safety Associate"
+                  fetchpriority="high"
+                >
+              </div>
+            </div>
+
+            <!-- Right: Text -->
+            <div class="col-md-6 ps-md-4 ps-lg-5">
+              <div class="d2c_hero_content">
+                <span class="d2c_hero_tag">
+                  <i class="fas fa-pills" aria-hidden="true"></i>
+                  Clinical Pharmacist
+                </span>
+                <span class="d2c_hero_subtitle">Aiko May D. Gregorio, RPh</span>
+                <h1 class="d2c_hero_title" id="hero-heading">
+                  Clinical Pharmacist &amp; Drug Safety <span>Specialist</span>
+                </h1>
+                <p class="d2c_hero_text">
+                  Dedicated to patient safety and precision pharmacovigilance. Over 10 years of experience across hospital clinical pharmacy and international drug safety reporting for global clinical trials.
+                </p>
+                <div class="d2c_hero_cta">
+                  <a
+                    href="./Aiko%20May%20Gregorio%20-%20Signed%20Resume.pdf"
+                    class="d2c_btn"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Download Aiko's resume PDF"
+                  >
+                    <i class="fas fa-download" aria-hidden="true"></i>
+                    Download Resume
+                  </a>
+                  <a href="#d2c_contact" class="d2c_btn d2c_btn_invert" aria-label="Go to contact section">
+                    Get in Touch
+                  </a>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+
+      <!-- ================================================================
+           3. STATS BAR
+           ================================================================ -->
+      <div class="d2c_counter" role="region" aria-label="Career statistics">
+        <div class="container">
+          <div class="row row-cols-2 row-cols-sm-4 g-0">
+            <div class="col">
+              <div class="d2c_counter_item d2c_animate">
+                <span class="d2c_counter_number" data-target="10" data-suffix="+">10+</span>
+                <span class="d2c_counter_label">Years Experience</span>
+              </div>
+            </div>
+            <div class="col">
+              <div class="d2c_counter_item d2c_animate">
+                <span class="d2c_counter_number" data-target="1000" data-suffix="+">1,000+</span>
+                <span class="d2c_counter_label">ICSRs Processed</span>
+              </div>
+            </div>
+            <div class="col">
+              <div class="d2c_counter_item d2c_animate">
+                <span class="d2c_counter_number" data-target="3" data-suffix="">3</span>
+                <span class="d2c_counter_label">Major Institutions</span>
+              </div>
+            </div>
+            <div class="col">
+              <div class="d2c_counter_item d2c_animate">
+                <span class="d2c_counter_number" data-target="2" data-suffix="">2</span>
+                <span class="d2c_counter_label">Global CROs</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- ================================================================
+           4. ABOUT SECTION
+           ================================================================ -->
+      <section class="d2c_about" id="d2c_about" aria-labelledby="about-heading">
+        <div class="container">
+          <div class="row align-items-center">
+
+            <!-- Left: Text -->
+            <div class="col-lg-6 pe-lg-5">
+              <div class="d2c_about_text">
+                <h2 class="d2c_title" id="about-heading">
+                  <span>About</span> Aiko
+                </h2>
+                <p>
+                  I am a licensed Registered Pharmacist and Drug Safety Associate based in the Philippines. Currently at ICON Plc, I process Individual Case Safety Reports (ICSRs) from global clinical trials, apply MedDRA coding conventions, and submit adverse drug reaction reports to EudraVigilance.
+                </p>
+                <p>
+                  My clinical foundation was built at St. Luke's Medical Center and Cardinal Santos Medical Center in Manila, followed by nearly four years in pharmacovigilance operations at Thermo Fisher Scientific. I hold a Bachelor of Science in Pharmacy and a Secondary Degree in Clinical Pharmacy, both from the University of Santo Tomas.
+                </p>
+                <a
+                  href="./Aiko%20May%20Gregorio%20-%20Signed%20Resume.pdf"
+                  class="d2c_btn mt-3"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Download Aiko's resume PDF"
+                >
+                  <i class="fas fa-download" aria-hidden="true"></i>
+                  Download Resume
+                </a>
+              </div>
+            </div>
+
+            <!-- Right: Photo -->
+            <div class="col-lg-6 mt-4 mt-lg-0 d-none d-lg-block">
+              <div class="d2c_about_image_wrap">
+                <img
+                  src="./IMG_6505.jpeg"
+                  alt="Aiko May D. Gregorio — pharmacist portrait"
+                  loading="lazy"
+                >
+                <div class="d2c_bg_gradient" aria-hidden="true"></div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+
+      <!-- ================================================================
+           5. AREAS OF EXPERTISE
+           ================================================================ -->
+      <section class="d2c_services" id="d2c_services" aria-labelledby="services-heading">
+        <div class="container">
+          <h2 class="d2c_title text-center" id="services-heading">
+            Areas of <span>Expertise</span>
+          </h2>
+
+          <div class="services_grid">
+
+            <article class="d2c_services_card d2c_animate" aria-labelledby="svc-pv">
+              <div class="d2c_services_icon_wrap" aria-hidden="true">
+                <i class="fas fa-shield-alt"></i>
+              </div>
+              <h3 class="d2c_service_title" id="svc-pv">Pharmacovigilance</h3>
+              <p class="d2c_service_desc">
+                Detection, assessment, and prevention of adverse drug reactions in clinical trials and post-marketing surveillance.
+              </p>
+            </article>
+
+            <article class="d2c_services_card d2c_animate" aria-labelledby="svc-dsr">
+              <div class="d2c_services_icon_wrap" aria-hidden="true">
+                <i class="fas fa-file-medical-alt"></i>
+              </div>
+              <h3 class="d2c_service_title" id="svc-dsr">Drug Safety Reporting</h3>
+              <p class="d2c_service_desc">
+                Processing ICSRs, generating case narratives, and submitting safety reports to regulatory authorities.
+              </p>
+            </article>
+
+            <article class="d2c_services_card d2c_animate" aria-labelledby="svc-med">
+              <div class="d2c_services_icon_wrap" aria-hidden="true">
+                <i class="fas fa-database"></i>
+              </div>
+              <h3 class="d2c_service_title" id="svc-med">MedDRA Coding</h3>
+              <p class="d2c_service_desc">
+                Coding diseases, adverse events, and medications using MedDRA conventions for safety databases.
+              </p>
+            </article>
+
+            <article class="d2c_services_card d2c_animate" aria-labelledby="svc-cp">
+              <div class="d2c_services_icon_wrap" aria-hidden="true">
+                <i class="fas fa-pills"></i>
+              </div>
+              <h3 class="d2c_service_title" id="svc-cp">Clinical Pharmacy</h3>
+              <p class="d2c_service_desc">
+                Patient medication therapy management, drug interaction evaluation, and clinical consultation.
+              </p>
+            </article>
+
+            <article class="d2c_services_card d2c_animate" aria-labelledby="svc-mm">
+              <div class="d2c_services_icon_wrap" aria-hidden="true">
+                <i class="fas fa-stethoscope"></i>
+              </div>
+              <h3 class="d2c_service_title" id="svc-mm">Medication Management</h3>
+              <p class="d2c_service_desc">
+                Compounding, dispensing, and monitoring medication therapies including parenteral nutrition.
+              </p>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+
+      <!-- ================================================================
+           6. EXPERIENCE HIGHLIGHTS (3 alternating panels)
+           ================================================================ -->
+
+      <!-- Panel 1: Image left, text right -->
+      <section class="d2c_features" id="d2c_features" aria-labelledby="exp1-heading">
+        <div class="container">
+          <div class="row justify-content-between align-items-center">
+
+            <!-- Image -->
+            <div class="col-md-6 mb-4 mb-md-0">
+              <div class="d2c_features_image_wrap has_vignette">
+                <img
+                  src="./IMG_7408.jpeg"
+                  alt="Aiko May D. Gregorio at ICON Plc, drug safety associate"
+                  loading="lazy"
+                >
+              </div>
+            </div>
+
+            <!-- Text -->
+            <div class="col-md-6 col-xl-5">
+              <div class="d2c_features_content">
+                <h2 class="d2c_number" aria-hidden="true">01</h2>
+                <h3 class="d2c_section_title" id="exp1-heading">ICON Plc — Drug Safety Associate</h3>
+                <p class="d2c_exp_subtitle">
+                  <i class="fas fa-calendar-alt" aria-hidden="true"></i>
+                  Jun 2023 – Present &nbsp;|&nbsp; Makati City, Philippines
+                </p>
+                <p>
+                  Processing Individual Case Safety Reports from clinical trials, spontaneous reports, and published literature. Responsible for MedDRA coding, case narrative generation, regulatory authority submissions, and electronic reporting to EudraVigilance. Supporting aggregated safety reports including DSURs and PSURs.
+                </p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Panel 2: Text left, image right -->
+      <section class="d2c_features d2c_features_alt" aria-labelledby="exp2-heading">
+        <div class="container">
+          <div class="row justify-content-between align-items-center">
+
+            <!-- Text (left on desktop, below on mobile) -->
+            <div class="col-md-6 col-xl-5 order-2 order-md-1 mt-4 mt-md-0">
+              <div class="d2c_features_content">
+                <h2 class="d2c_number" aria-hidden="true">02</h2>
+                <h3 class="d2c_section_title" id="exp2-heading">Thermo Fisher Scientific — Safety Specialist</h3>
+                <p class="d2c_exp_subtitle">
+                  <i class="fas fa-calendar-alt" aria-hidden="true"></i>
+                  Aug 2019 – May 2023 &nbsp;|&nbsp; Bonifacio Global City, Philippines
+                </p>
+                <p>
+                  Progressed from Associate Safety Administrator to Safety Specialist over nearly four years. Led day-to-day pharmacovigilance activities, managed safety database entries, supported audit readiness, and mentored junior staff. Provided 24-hour on-call ICSR intake coverage.
+                </p>
+              </div>
+            </div>
+
+            <!-- Image (right on desktop, above on mobile) -->
+            <div class="col-md-6 order-1 order-md-2 mb-4 mb-md-0">
+              <div class="d2c_features_image_wrap has_overlay">
+                <img
+                  src="./IMG_6505.jpeg"
+                  alt="Aiko May D. Gregorio at Thermo Fisher Scientific, safety specialist"
+                  loading="lazy"
+                >
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Panel 3: Image left, text right -->
+      <section class="d2c_features" id="d2c_features_3" aria-labelledby="exp3-heading">
+        <div class="container">
+          <div class="row justify-content-between align-items-center">
+
+            <!-- Image -->
+            <div class="col-md-6 mb-4 mb-md-0">
+              <div class="d2c_features_image_wrap has_overlay_warm">
+                <img
+                  src="./IMG_6505.jpeg"
+                  alt="Aiko May D. Gregorio as Clinical Pharmacist at St. Luke's and Cardinal Santos Medical Centers"
+                  loading="lazy"
+                >
+              </div>
+            </div>
+
+            <!-- Text -->
+            <div class="col-md-6 col-xl-5">
+              <div class="d2c_features_content">
+                <h2 class="d2c_number" aria-hidden="true">03</h2>
+                <h3 class="d2c_section_title" id="exp3-heading">Clinical Pharmacy — St. Luke's &amp; Cardinal Santos</h3>
+                <p class="d2c_exp_subtitle">
+                  <i class="fas fa-calendar-alt" aria-hidden="true"></i>
+                  2015 – 2019 &nbsp;|&nbsp; Manila, Philippines
+                </p>
+                <p>
+                  Served as Clinical Pharmacist ensuring appropriate medication prescriptions, evaluating patient conditions, and advising on dosages and drug interactions. Managed drug dispensing for outpatient and inpatient services, compounded Total Parenteral Nutrition, and spearheaded daily pharmacy functions including staff training and regulatory compliance.
+                </p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+
+      <!-- ================================================================
+           7. CREDENTIALS & EDUCATION
+           ================================================================ -->
+      <section class="d2c_credentials" id="d2c_credentials" aria-labelledby="credentials-heading">
+        <div class="container">
+          <h2 class="d2c_title text-center" id="credentials-heading">
+            Credentials &amp; <span>Education</span>
+          </h2>
+
+          <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4 mt-2">
+
+            <div class="col">
+              <article class="d2c_credentials_card d2c_animate" aria-labelledby="cred-1">
+                <div class="d2c_credentials_icon" aria-hidden="true">
+                  <i class="fas fa-certificate"></i>
+                </div>
+                <h3 class="d2c_credentials_title" id="cred-1">Licensed Pharmacist</h3>
+                <p class="d2c_credentials_detail">
+                  Professional Regulation Commission, Republic of the Philippines (2015 – Present)
+                </p>
+              </article>
+            </div>
+
+            <div class="col">
+              <article class="d2c_credentials_card d2c_animate" aria-labelledby="cred-2">
+                <div class="d2c_credentials_icon" aria-hidden="true">
+                  <i class="fas fa-graduation-cap"></i>
+                </div>
+                <h3 class="d2c_credentials_title" id="cred-2">Clinical Pharmacy</h3>
+                <p class="d2c_credentials_detail">
+                  Secondary Degree, Major in Clinical Pharmacy — University of Santo Tomas (2016–2017)
+                </p>
+              </article>
+            </div>
+
+            <div class="col">
+              <article class="d2c_credentials_card d2c_animate" aria-labelledby="cred-3">
+                <div class="d2c_credentials_icon" aria-hidden="true">
+                  <i class="fas fa-university"></i>
+                </div>
+                <h3 class="d2c_credentials_title" id="cred-3">BS Pharmacy</h3>
+                <p class="d2c_credentials_detail">
+                  Bachelor of Science in Pharmacy — University of Santo Tomas (2010–2015)
+                </p>
+              </article>
+            </div>
+
+            <div class="col">
+              <article class="d2c_credentials_card d2c_animate" aria-labelledby="cred-4">
+                <div class="d2c_credentials_icon" aria-hidden="true">
+                  <i class="fas fa-heartbeat"></i>
+                </div>
+                <h3 class="d2c_credentials_title" id="cred-4">BLS Provider</h3>
+                <p class="d2c_credentials_detail">
+                  Basic Life Support Provider — American Heart Association (2017–2019)
+                </p>
+              </article>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+
+      <!-- ================================================================
+           8. CAREER MILESTONES
+           ================================================================ -->
+      <section class="d2c_milestones" id="d2c_milestones" aria-labelledby="milestones-heading">
+        <div class="container">
+          <h2 class="d2c_title text-center" id="milestones-heading">
+            Career <span>Milestones</span>
+          </h2>
+
+          <div class="milestones_grid">
+
+            <article class="d2c_milestone_card d2c_animate" aria-labelledby="ms-1">
+              <i class="fas fa-microscope d2c_milestone_icon" aria-hidden="true"></i>
+              <h3 class="d2c_milestone_title" id="ms-1">Global Drug Safety</h3>
+              <p class="d2c_milestone_text">
+                Processing adverse event reports from international clinical trials at one of the world's largest contract research organizations.
+              </p>
+            </article>
+
+            <article class="d2c_milestone_card d2c_animate" aria-labelledby="ms-2">
+              <i class="fas fa-globe-americas d2c_milestone_icon" aria-hidden="true"></i>
+              <h3 class="d2c_milestone_title" id="ms-2">EudraVigilance Submissions</h3>
+              <p class="d2c_milestone_text">
+                Electronic submission of safety reports to the European Medicines Agency regulatory database.
+              </p>
+            </article>
+
+            <article class="d2c_milestone_card d2c_animate" aria-labelledby="ms-3">
+              <i class="fas fa-hospital d2c_milestone_icon" aria-hidden="true"></i>
+              <h3 class="d2c_milestone_title" id="ms-3">Hospital Clinical Practice</h3>
+              <p class="d2c_milestone_text">
+                Over four years of hands-on clinical pharmacy across two of Manila's premier medical centers.
+              </p>
+            </article>
+
+            <article class="d2c_milestone_card d2c_animate" aria-labelledby="ms-4">
+              <i class="fas fa-users d2c_milestone_icon" aria-hidden="true"></i>
+              <h3 class="d2c_milestone_title" id="ms-4">Team Leadership</h3>
+              <p class="d2c_milestone_text">
+                Mentoring junior pharmacovigilance staff, supporting audit readiness, and training new safety team members.
+              </p>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+
+      <!-- ================================================================
+           9. CONTACT SECTION
+           ================================================================ -->
+      <section class="d2c_contact" id="d2c_contact" aria-labelledby="contact-heading">
+        <div class="container">
+          <div class="row align-items-center">
+
+            <!-- Left: Photo (desktop only) -->
+            <div class="col-lg-5 d-none d-lg-block pe-lg-4">
+              <img
+                src="./IMG_6505.jpeg"
+                alt="Aiko May D. Gregorio — contact photo"
+                loading="lazy"
+                class="d2c_contact_photo"
+              >
+            </div>
+
+            <!-- Right: Form -->
+            <div class="col-lg-7">
+              <div class="d2c_contact_form">
+                <h2 class="d2c_title" id="contact-heading">Get in Touch</h2>
+                <p class="d2c_contact_intro">
+                  I am open to pharmacovigilance, drug safety, and clinical pharmacy opportunities. Feel free to reach out.
+                </p>
+
+                <form
+                  class="form_validation"
+                  action="mailto:aiqmay@yahoo.com"
+                  method="post"
+                  enctype="text/plain"
+                  aria-label="Contact form"
+                >
+                  <div class="row">
+                    <div class="col-md-6">
+                      <div class="form-group">
+                        <label for="contact-name">Full Name</label>
+                        <input
+                          type="text"
+                          class="form-control"
+                          id="contact-name"
+                          name="name"
+                          placeholder="Your full name"
+                          required
+                          autocomplete="name"
+                          aria-required="true"
+                        >
+                      </div>
+                    </div>
+                    <div class="col-md-6">
+                      <div class="form-group">
+                        <label for="contact-email">Email Address</label>
+                        <input
+                          type="email"
+                          class="form-control"
+                          id="contact-email"
+                          name="email"
+                          placeholder="your@email.com"
+                          required
+                          autocomplete="email"
+                          aria-required="true"
+                        >
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="contact-subject">Subject</label>
+                    <input
+                      type="text"
+                      class="form-control"
+                      id="contact-subject"
+                      name="subject"
+                      placeholder="How can I help you?"
+                      required
+                      aria-required="true"
+                    >
+                  </div>
+
+                  <div class="form-group">
+                    <label for="contact-message">Message</label>
+                    <textarea
+                      class="form-control"
+                      id="contact-message"
+                      name="message"
+                      rows="5"
+                      placeholder="Write your message here..."
+                      required
+                      aria-required="true"
+                    ></textarea>
+                  </div>
+
+                  <button
+                    type="submit"
+                    class="d2c_btn"
+                    aria-label="Send message to Aiko"
+                  >
+                    <i class="fas fa-paper-plane" aria-hidden="true"></i>
+                    Send Message
+                  </button>
+                </form>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+
+      <!-- ================================================================
+           10. FOOTER
+           ================================================================ -->
+      <footer class="d2c_footer" role="contentinfo">
+        <div class="container">
+          <div class="row">
+
+            <!-- Col 1: Brand + Tagline -->
+            <div class="col-md-12 col-lg-5 d2c_footer_1">
+              <div class="d2c_footer_logo">
+                <span class="d2c_footer_logo_text">AIKO <span>GREGORIO</span></span>
+              </div>
+              <p>
+                Clinical Pharmacist &amp; Drug Safety Associate dedicated to patient safety and precision pharmacovigilance.
+              </p>
+            </div>
+
+            <!-- Col 2: Contact Info (email + location only) -->
+            <div class="col-md col-lg-3 d2c_footer_2">
+              <h4>Get in Touch</h4>
+              <p>
+                <span><i class="fas fa-envelope" aria-hidden="true"></i></span>
+                <a href="mailto:aiqmay@yahoo.com" aria-label="Email Aiko at aiqmay@yahoo.com">
+                  aiqmay@yahoo.com
+                </a>
+              </p>
+              <p>
+                <span><i class="fas fa-map-marker-alt" aria-hidden="true"></i></span>
+                Quezon City, Philippines
+              </p>
+            </div>
+
+            <!-- Col 3: Social Links -->
+            <div class="col-md d2c_footer_3">
+              <h4>Connect</h4>
+              <div class="d2c_social" aria-label="Social media links">
+                <a
+                  href="https://www.linkedin.com/in/aikomaygregorio/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Visit Aiko's LinkedIn profile"
+                >
+                  <span><i class="fab fa-linkedin-in" aria-hidden="true"></i></span>
+                </a>
+                <a
+                  href="mailto:aiqmay@yahoo.com"
+                  aria-label="Send Aiko an email"
+                >
+                  <span><i class="fas fa-envelope" aria-hidden="true"></i></span>
+                </a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Copyright bar -->
+        <div class="container d2c_copyright">
+          <div class="row">
+            <div class="col text-center d2c_copyright_text_col">
+              <p class="mb-0">
+                &copy; 2026 Aiko May D. Gregorio. All Rights Reserved.
+              </p>
+            </div>
+          </div>
+        </div>
+      </footer>
+
+    </main><!-- /#main-content -->
+
+
+    <!-- Scroll to Top Button -->
+    <div id="scrollToTopBtn">
+      <a href="#d2c_hero" aria-label="Scroll back to top">
+        <i class="fas fa-chevron-up" aria-hidden="true"></i>
+      </a>
+    </div>
+
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Inline Vanilla JS -->
+    <script>
+      (function () {
+        'use strict';
+
+        /* ---------------------------------------------------------------
+           1. PRELOADER — hide with fade after page load
+        --------------------------------------------------------------- */
+        function initPreloader() {
+          var preloader = document.getElementById('preloader');
+          if (!preloader) return;
+
+          function hidePreloader() {
+            preloader.classList.add('loaded');
+            // Remove from DOM after transition
+            preloader.addEventListener('transitionend', function () {
+              preloader.remove();
+            }, { once: true });
+          }
+
+          if (document.readyState === 'complete') {
+            hidePreloader();
+          } else {
+            window.addEventListener('load', hidePreloader);
+            // Fallback: force hide after 4s
+            setTimeout(hidePreloader, 4000);
+          }
+        }
+
+        /* ---------------------------------------------------------------
+           2. STICKY NAVBAR SHADOW — add .scrolled on scroll > 50px
+        --------------------------------------------------------------- */
+        function initNavbarScroll() {
+          var navbar = document.querySelector('.d2c_navbar');
+          if (!navbar) return;
+
+          function onScroll() {
+            if (window.scrollY > 50) {
+              navbar.classList.add('scrolled');
+            } else {
+              navbar.classList.remove('scrolled');
+            }
+          }
+
+          window.addEventListener('scroll', onScroll, { passive: true });
+          onScroll(); // Initial check
+        }
+
+        /* ---------------------------------------------------------------
+           3. ACTIVE NAV LINK — highlight nav link for visible section
+        --------------------------------------------------------------- */
+        function initActiveNav() {
+          var sections = document.querySelectorAll('section[id]');
+          var navItems = document.querySelectorAll('#navLinks .nav-item');
+
+          // Build a map: section id → nav item
+          var navMap = {};
+          navItems.forEach(function (item) {
+            var link = item.querySelector('.nav-link');
+            if (!link) return;
+            var href = link.getAttribute('href');
+            if (href && href.startsWith('#')) {
+              navMap[href.slice(1)] = item;
+            }
+          });
+
+          if (!('IntersectionObserver' in window)) return;
+
+          var observer = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+              if (!entry.isIntersecting) return;
+              var id = entry.target.id;
+              // Remove active from all
+              navItems.forEach(function (ni) { ni.classList.remove('active'); });
+              // Add active to matching
+              if (navMap[id]) {
+                navMap[id].classList.add('active');
+              }
+            });
+          }, {
+            rootMargin: '-20% 0px -70% 0px',
+            threshold: 0
+          });
+
+          sections.forEach(function (sec) { observer.observe(sec); });
+        }
+
+        /* ---------------------------------------------------------------
+           4. SMOOTH SCROLL — for all nav anchor links
+        --------------------------------------------------------------- */
+        function initSmoothScroll() {
+          document.querySelectorAll('a[href^="#"]').forEach(function (anchor) {
+            anchor.addEventListener('click', function (e) {
+              var targetId = this.getAttribute('href');
+              if (targetId === '#') return;
+              var target = document.querySelector(targetId);
+              if (!target) return;
+              e.preventDefault();
+              target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            });
+          });
+        }
+
+        /* ---------------------------------------------------------------
+           5. SCROLL-TO-TOP BUTTON — show/hide + scroll action
+        --------------------------------------------------------------- */
+        function initScrollToTop() {
+          var btn = document.getElementById('scrollToTopBtn');
+          if (!btn) return;
+
+          function onScroll() {
+            if (window.scrollY > 400) {
+              btn.classList.add('visible');
+            } else {
+              btn.classList.remove('visible');
+            }
+          }
+
+          window.addEventListener('scroll', onScroll, { passive: true });
+
+          btn.querySelector('a').addEventListener('click', function (e) {
+            e.preventDefault();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          });
+        }
+
+        /* ---------------------------------------------------------------
+           6. COUNTER ANIMATION — animate stats when bar enters view
+        --------------------------------------------------------------- */
+        function initCounters() {
+          var counterSection = document.querySelector('.d2c_counter');
+          if (!counterSection) return;
+
+          var counters = counterSection.querySelectorAll('.d2c_counter_number[data-target]');
+
+          // Fallback for browsers without IntersectionObserver: show final values immediately
+          if (!('IntersectionObserver' in window)) {
+            counters.forEach(function (el) {
+              var target = parseInt(el.getAttribute('data-target'), 10);
+              var suffix = el.getAttribute('data-suffix') || '';
+              el.textContent = (target >= 1000 ? target.toLocaleString() : target) + suffix;
+            });
+            return;
+          }
+
+          var animated = false;
+
+          function animateCounter(el) {
+            var target = parseInt(el.getAttribute('data-target'), 10);
+            var suffix = el.getAttribute('data-suffix') || '';
+            var duration = 1600;
+            var start = null;
+
+            function step(timestamp) {
+              if (!start) start = timestamp;
+              var progress = Math.min((timestamp - start) / duration, 1);
+              // Ease-out cubic
+              var eased = 1 - Math.pow(1 - progress, 3);
+              var current = Math.round(eased * target);
+
+              // Format with comma for 1000+
+              var formatted = target >= 1000
+                ? current.toLocaleString()
+                : String(current);
+
+              el.textContent = formatted + suffix;
+
+              if (progress < 1) {
+                requestAnimationFrame(step);
+              } else {
+                // Ensure final value
+                el.textContent = (target >= 1000 ? target.toLocaleString() : target) + suffix;
+              }
+            }
+
+            requestAnimationFrame(step);
+          }
+
+          var observer = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting && !animated) {
+                animated = true;
+                counters.forEach(function (counter) {
+                  animateCounter(counter);
+                });
+                observer.disconnect();
+              }
+            });
+          }, { threshold: 0.4 });
+
+          observer.observe(counterSection);
+        }
+
+        /* ---------------------------------------------------------------
+           7. SCROLL ANIMATIONS — add .in_view to .d2c_animate elements
+        --------------------------------------------------------------- */
+        function initScrollAnimations() {
+          var animatedEls = document.querySelectorAll('.d2c_animate');
+          if (!animatedEls.length || !('IntersectionObserver' in window)) {
+            // Fallback: show all immediately
+            animatedEls.forEach(function (el) { el.classList.add('in_view'); });
+            return;
+          }
+
+          var observer = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('in_view');
+                observer.unobserve(entry.target);
+              }
+            });
+          }, {
+            rootMargin: '0px 0px -60px 0px',
+            threshold: 0.1
+          });
+
+          animatedEls.forEach(function (el) { observer.observe(el); });
+        }
+
+        /* ---------------------------------------------------------------
+           8. MOBILE NAV CLOSE — close collapse after clicking a link
+        --------------------------------------------------------------- */
+        function initMobileNavClose() {
+          var navCollapse = document.getElementById('navbarMain');
+          if (!navCollapse) return;
+
+          navCollapse.querySelectorAll('.nav-link').forEach(function (link) {
+            link.addEventListener('click', function () {
+              // Only collapse on mobile (< lg breakpoint)
+              if (window.innerWidth < 992) {
+                var bsCollapse = bootstrap.Collapse.getInstance(navCollapse);
+                if (bsCollapse) {
+                  bsCollapse.hide();
+                }
+              }
+            });
+          });
+        }
+
+        /* ---------------------------------------------------------------
+           INIT ALL
+        --------------------------------------------------------------- */
+        initPreloader();
+        initNavbarScroll();
+        initSmoothScroll();
+        initScrollToTop();
+        initMobileNavClose();
+
+        // DOM-dependent inits
+        if (document.readyState === 'loading') {
+          document.addEventListener('DOMContentLoaded', function () {
+            initActiveNav();
+            initCounters();
+            initScrollAnimations();
+          });
+        } else {
+          initActiveNav();
+          initCounters();
+          initScrollAnimations();
+        }
+
+      }());
+    </script>
+
+  </body>
+</html>
